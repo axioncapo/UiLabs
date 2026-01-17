@@ -1,0 +1,1 @@
+components is for normalize the objects on run time

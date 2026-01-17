@@ -1,0 +1,10 @@
+[package]
+name = "brinkokevin/typedpromise"
+description = "Types are not perfect, but they are better than nothing."
+version = "4.0.2"
+license = "MIT"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+include = ["lib", "default.project.json", "LICENSE"]
+
+[dependencies]
